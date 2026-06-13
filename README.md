@@ -23,6 +23,12 @@ How It Works:
 -Recognized faces are marked present.
 -Attendance is recorded once per person per day.
 
+How to use:
+-Create a folder with a name
+-Add some photos to train and train using the data
+-Once training is done, it is ready to detect and recognise new faces
+-Add more photos in face/train folder for more accuracy
+
 Future Improvements:
 -Better recognition
 -Training on more images
